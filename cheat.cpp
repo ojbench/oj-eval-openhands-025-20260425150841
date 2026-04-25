@@ -72,11 +72,11 @@ class Cheat : public Transform {
   }
 };
 
-/*
+#ifndef NO_MAIN
 int main() {
   auto code = scanProgram(std::cin);
   auto cheat = Cheat().transformProgram(code);
   std::cout << cheat->toString();
   return 0;
 }
-*/
+#endif

@@ -1,5 +1,5 @@
 CXXFLAGS=-g -O2 -MMD -std=c++17
-BINS=eval cheat anticheat
+BINS=eval cheat anticheat code
 SRCS=lang.cpp $(BINS:=.cpp)
 SUBMITFILES=$(BINS:=-submit.cpp)
 OBJS=$(SRCS:.cpp=.o)
